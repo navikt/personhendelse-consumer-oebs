@@ -1,9 +1,4 @@
-# FROM ghcr.io/navikt/baseimages/temurin:21
-FROM gcr.io/distroless/java21
-
-WORKDIR /app
-
-ARG JAR_FILE=target/*.jar
-COPY ${JAR_FILE} app.jar
-
-ENTRYPOINT ["java","-jar","app.jar"]
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/jre@sha256:62997015e83c649d724b1cc7b97e2644311b9222527b9b0eab5df1d8d26deb0e
+ENV TZ="Europe/Oslo"
+COPY target/*.jar app.jar
+CMD ["-jar","app.jar"]
