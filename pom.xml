@@ -36,7 +36,6 @@
         <logback-classic>1.5.16</logback-classic>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <org-codehaus-mojo-version>3.9.0</org-codehaus-mojo-version>
         <logstash-logback-encoder.version>9.0</logstash-logback-encoder.version>
         <sonar-maven-plugin.version>4.0.0.4121</sonar-maven-plugin.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
@@ -148,11 +147,6 @@
             <groupId>org.awaitility</groupId>
             <artifactId>awaitility</artifactId>
             <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.codehaus.mojo</groupId>
-            <artifactId>build-helper-maven-plugin</artifactId>
-            <version>${org-codehaus-mojo-version}</version>
         </dependency>
 
         <dependency>
