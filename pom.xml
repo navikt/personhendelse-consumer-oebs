@@ -170,7 +170,7 @@
             <dependency>
                 <groupId>at.yawk.lz4</groupId>
                 <artifactId>lz4-java</artifactId>
-                <version>1.15.0</version>
+                <version>1.16.0</version>
             </dependency>
 
             <!-- CVE-2026-108106, CVE-2026-93451, CVE-2026-116590.
